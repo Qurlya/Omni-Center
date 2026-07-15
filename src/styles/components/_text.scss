@@ -1,0 +1,10 @@
+@use '@/styles/variables' as *;
+
+.title{
+  font-family: $font-family-base;
+  font-size: 14px;
+  font-weight: 600;
+  color: $color-text-primary;
+  letter-spacing: -0.01em;
+  padding-left: 8px;
+}

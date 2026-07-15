@@ -1,0 +1,23 @@
+@use '@/styles/variables' as *;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: $color-bg-body;
+  color: $color-text-primary;
+  font-family: $font-family-base;
+
+  min-height: 100vh;
+  width: 100%;
+}
+
+p{
+  margin: 0;
+  padding: 0;
+}

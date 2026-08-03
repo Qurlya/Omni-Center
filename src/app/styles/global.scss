@@ -1,0 +1,23 @@
+@use 'variables' as *;
+@use 'reset' as *;
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: $color-scrollbar-thumb;
+  border-radius: 5px;
+  border: 2px solid $color-bg-body; /* to make it look floating */
+}
+::-webkit-scrollbar-thumb:hover {
+  background: $color-scrollbar-hover;
+}
+
+::selection {
+  background: $color-selection-bg;
+  color: $color-selection-text;
+}

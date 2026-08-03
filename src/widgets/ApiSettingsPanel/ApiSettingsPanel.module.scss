@@ -1,0 +1,365 @@
+@use '@/app/styles/variables' as *;
+
+.panel {
+  width: 50%;
+  border-right: 1px solid $color-border-main;
+  overflow: auto;
+  padding-top: 0;
+}
+
+.content {
+  padding: 20px 20px 32px;
+}
+
+.bottomActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.clearBtnGlobal {
+  background: rgba(224, 108, 117, 0.1);
+  border: 1px solid rgba(224, 108, 117, 0.3);
+  color: #e06c75;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: rgba(224, 108, 117, 0.2);
+  }
+}
+
+.card {
+  background: $color-bg-surface;
+  border: 1px solid $color-border-main;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.methodSelector {
+  position: relative;
+}
+
+.methodBtn {
+  border: 1px solid;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: $font-family-mono;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 5px 10px;
+  min-width: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  background: transparent;
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 100;
+  background: #2b2d30;
+  border: 1px solid $color-border-main;
+  border-radius: 6px;
+  margin-top: 3px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  min-width: 80px;
+}
+
+.dropdownItem {
+  padding: 7px 12px;
+  cursor: pointer;
+  font-family: $font-family-mono;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.1s;
+  
+  &:hover {
+    background: rgba(255, 255, 255, 0.05);
+  }
+}
+
+.pathInputWrapper {
+  flex: 1;
+}
+
+.descWrapper {
+}
+
+.textarea {
+  background: transparent;
+  border: 1px solid $color-border-main;
+  border-radius: 5px;
+  color: $color-text-primary;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.65;
+  padding: 8px 10px;
+  outline: none;
+  resize: vertical;
+  width: 100%;
+  transition: border-color 0.15s;
+
+  &:focus {
+    border-color: $color-border-focus;
+  }
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  color: $color-text-secondary;
+  cursor: pointer;
+  user-select: none;
+  
+  input {
+    accent-color: $color-accent-blue;
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+    margin: 0;
+  }
+}
+
+.sectionHeaderActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.clearBtnInline {
+  background: transparent;
+  border: none;
+  color: rgba(224, 108, 117, 0.8);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.15s;
+
+  &:hover {
+    color: #e06c75;
+    text-decoration: underline;
+  }
+}
+
+.table {
+  border: 1px solid $color-border-main;
+  border-radius: 6px;
+  margin-bottom: 24px;
+  background: rgba(255, 255, 255, 0.01);
+}
+
+.tbody {
+  display: flex;
+  flex-direction: column;
+}
+
+.tr {
+  display: grid;
+  gap: 4px;
+  padding: 5px 8px;
+  border-bottom: 1px solid $color-border-main;
+  align-items: center;
+  transition: background 0.1s;
+  
+  &:hover {
+    background: rgba(255, 255, 255, 0.03);
+  }
+  
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.entityBlock {
+  margin-bottom: 20px;
+  padding: 12px;
+  background: rgba(88, 145, 212, 0.03);
+  border: 1px solid rgba(88, 145, 212, 0.18);
+  border-radius: 8px;
+}
+
+.checkboxCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  input {
+    accent-color: $color-accent-blue;
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+    margin: 0;
+  }
+}
+
+.exampleHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.exampleTitle {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $color-text-primary;
+}
+
+.exampleActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.copyJsonBtn {
+  background: transparent;
+  border: 1px solid $color-border-main;
+  color: $color-text-secondary;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  
+  &:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: $color-text-primary;
+  }
+  
+  &.copied {
+    color: $color-success-green;
+    border-color: rgba(152, 195, 121, 0.3);
+    background: $color-success-green-dim;
+  }
+}
+
+.exampleTabs {
+  display: flex;
+  background: #0b0e1a;
+  border: 1px solid $color-border-main;
+  border-radius: 6px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.exTab {
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  color: $color-text-muted;
+  cursor: pointer;
+  font-size: 11.5px;
+  font-weight: 400;
+  padding: 4px 12px;
+  transition: all 0.15s;
+
+  &.exTabActive {
+    background: $color-accent-blue;
+    color: #000;
+    font-weight: 600;
+  }
+}
+
+.autoExampleBox {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 24px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid $color-border-main;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.emptyExample {
+  font-size: 12px;
+  color: $color-text-muted;
+  padding: 8px 0;
+}
+
+.autoExampleRow {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 8px;
+  align-items: center;
+  padding: 4px 0;
+  border-bottom: 1px solid $color-border-main;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.autoExampleLabel {
+  font-family: $font-family-mono;
+  font-size: 11.5px;
+  color: #79b8ff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.autoExampleType {
+  font-size: 10px;
+  color: $color-text-muted;
+  flex-shrink: 0;
+}
+
+.autoExampleInput {
+  flex: 1;
+}
+
+.manualTextarea {
+  background: $code-bg;
+  border: 1px solid $code-border;
+  border-radius: 5px;
+  color: $code-text-default;
+  font-family: $font-family-mono;
+  font-size: 12px;
+  line-height: 1.65;
+  padding: 10px 12px;
+  outline: none;
+  resize: vertical;
+  width: 100%;
+  transition: border-color 0.15s;
+  margin-bottom: 24px;
+  min-height: 120px;
+
+  &:focus {
+    border-color: $color-border-focus;
+  }
+}

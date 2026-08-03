@@ -1,0 +1,120 @@
+@use '@/app/styles/variables' as *;
+
+.panel {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-top: 0;
+  background: $color-bg-panel;
+}
+
+.toolbar {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  height: 40px;
+  border-bottom: 1px solid $color-border-main;
+  background: #27282c;
+}
+
+.tabsContainer {
+  display: flex;
+  gap: 0;
+}
+
+.tabBtn {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-right: none;
+  color: $color-text-secondary;
+  cursor: pointer;
+  font-size: 12.5px;
+  font-weight: 400;
+  padding: 0 18px;
+  height: 40px;
+  transition: all 0.15s;
+  letter-spacing: -0.01em;
+
+  &.tabBtnActive {
+    background: $color-bg-panel;
+    border-bottom-color: $color-accent-blue;
+    color: $color-text-primary;
+    font-weight: 500;
+  }
+
+  &.tabBtnFirst {
+    border-right: 1px solid $color-border-main;
+  }
+}
+
+.copyBtn {
+  background: $color-accent-blue-dim;
+  border: 1px solid rgba(88, 145, 212, 0.25);
+  border-radius: 5px;
+  color: $color-text-accent;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 12px;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  &.copyBtnSuccess {
+    background: $color-success-green-dim;
+    border-color: rgba(152, 195, 121, 0.3);
+    color: $color-success-green;
+  }
+}
+
+.contentScroll {
+  flex: 1;
+  overflow: auto;
+}
+
+.previewContent {
+  padding: 20px 22px 32px;
+}
+
+.markdownContentWrapper {
+  position: relative;
+  height: 100%;
+}
+
+.langBadge {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background: #27282c;
+  border-bottom: 1px solid $color-border-main;
+}
+
+.langBadgeText {
+  font-family: $font-family-mono;
+  font-size: 10px;
+  color: $color-text-muted;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pre {
+  margin: 0;
+  padding: 16px 18px;
+  font-family: $font-family-mono;
+  font-size: 12px;
+  line-height: 1.75;
+  color: #a9b7c6;
+  background: $code-bg;
+  white-space: pre-wrap;
+  word-break: break-word;
+  min-height: calc(100% - 33px);
+}

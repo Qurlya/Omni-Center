@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+// Фоны (Backgrounds)
+$color-bg-body: #09090f;
+$color-bg-ide: #1e1f22;
+$color-bg-panel: #2b2d30;
+$color-bg-surface: #2b2d30;
+$color-bg-surface-hover: #323538;
+$color-bg-topbar: rgba(30, 31, 34, 0.97);
+
+// Границы (Borders)
+$color-border-main: #3c3f41;
+$color-border-focus: #5891d4;
+$color-code-border: #3c3f41;
+
+// Текст (Typography)
+$color-text-primary: #babcca;
+$color-text-secondary: #8c8e95;
+$color-text-muted: #5e6060;
+$color-text-accent: #7ab8ff;
+
+// Акцентные цвета (Brand / Accents)
+$color-accent-blue: #5891d4;
+$color-accent-blue-dim: rgba(88, 145, 212, 0.12);
+$color-danger-red: #e06c75;
+$color-danger-red-dim: rgba(248, 113, 113, 0.15);
+$color-success-green: #98c379;
+$color-success-green-dim: rgba(152, 195, 121, 0.12);
+
+// UI элементы
+$color-btn-plus: #313438;
+$color-btn-plus-hover: #3c4043;
+$color-scrollbar-thumb: #1e2235;
+$color-scrollbar-hover: #2a2f47;
+$color-selection-bg: rgba(0, 212, 168, 0.2);
+$color-selection-text: #e2e8f0;
+
+$code-bg: #1e1f22;
+$code-bg-header: #0d1020;
+$code-text-default: #a9c6f5;
+$code-border: #3c3f41;
+
+$token-key: #9876aa;
+$token-string: #6a8759;
+$token-number: #6897bb;
+$token-boolean: #cc7832;
+$token-punctuation: #a9b7c6;
+$token-dimmed: #5e6060;
+
+$font-family-base: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+$font-family-mono: 'JetBrains Mono', monospace;
+
+$font-weight-light: 300;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;

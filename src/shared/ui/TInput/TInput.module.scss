@@ -1,0 +1,23 @@
+@use '@/app/styles/variables' as *;
+
+.input {
+  background: $color-bg-surface;
+  border: 1px solid $color-border-main;
+  border-radius: 5px;
+  color: $color-text-primary;
+  font-family: inherit;
+  font-size: 12.5px;
+  padding: 5px 8px;
+  outline: none;
+  width: 100%;
+  transition: border-color 0.15s;
+
+  &:focus {
+    border-color: $color-border-focus;
+  }
+}
+
+.mono {
+  font-family: $font-family-mono;
+  font-size: 11.5px;
+}
